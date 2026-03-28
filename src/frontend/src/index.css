@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+}
+
+@layer base {
+  :root {
+    --radius: 1rem;
+
+    /* Blue-based primary */
+    --primary: 0.52 0.22 255;
+    --primary-foreground: 1 0 0;
+
+    /* Purple accent */
+    --accent: 0.55 0.22 290;
+    --accent-foreground: 1 0 0;
+
+    /* Soft backgrounds */
+    --background: 0.97 0.01 260;
+    --foreground: 0.2 0.02 260;
+
+    --card: 1 0 0;
+    --card-foreground: 0.2 0.02 260;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.2 0.02 260;
+
+    --secondary: 0.93 0.04 255;
+    --secondary-foreground: 0.35 0.1 255;
+
+    --muted: 0.93 0.02 260;
+    --muted-foreground: 0.5 0.04 260;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+
+    --border: 0.88 0.04 260;
+    --input: 0.88 0.04 260;
+    --ring: 0.52 0.22 255;
+
+    /* Subject colors */
+    --subject-math: 0.55 0.22 255;
+    --subject-science: 0.55 0.2 145;
+    --subject-history: 0.55 0.18 35;
+    --subject-language: 0.55 0.22 310;
+    --subject-geography: 0.55 0.2 195;
+    --subject-art: 0.6 0.2 25;
+    --subject-music: 0.55 0.22 290;
+    --subject-coding: 0.45 0.18 225;
+
+    /* User bubble */
+    --user-bubble: 0.52 0.22 255;
+    --user-bubble-fg: 1 0 0;
+
+    /* AI bubble */
+    --ai-bubble: 0.96 0.03 260;
+    --ai-bubble-fg: 0.2 0.02 260;
+
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.205 0 0;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.97 0 0;
+    --sidebar-accent-foreground: 0.205 0 0;
+    --sidebar-border: 0.922 0 0;
+    --sidebar-ring: 0.708 0 0;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 16px;
+  }
+}
